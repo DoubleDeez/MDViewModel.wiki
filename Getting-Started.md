@@ -78,3 +78,10 @@ _BP View Model Classes Coming soon..._
 
 To display the character name from the Example Character View Model we setup above, create a simple UMG Widget with a TextBlock that we'll bind to our view model and add the widget to your HUD.
 
+Open up your UMG Widget Blueprint and switch to Graph Mode. Open the View Model editor, either from the drawer button at the bottom or from the menu bar Window -> View Models.
+
+Click the **+ Add View Model** button at the bottom left of the view model editor tab.
+
+![image](https://github.com/DoubleDeez/MDViewModel/assets/1893819/e10c4c47-7741-4624-a7c6-512824d54858)
+
+This will open a new window where you'll select the view model you want to bind your View to and set how that view model instance will be retrieved or set on your View. 
