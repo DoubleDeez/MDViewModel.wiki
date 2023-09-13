@@ -4,7 +4,7 @@ The MDViewModel plugin is an Unreal-ified implementation of the [Model-View-View
 
 Notable Features:
 - Bind UMG Widgets and Actor Blueprints to View Models
-- Cache View Model objects for the life time of their model data source
+- Caches View Model objects for the life time of their model data source
 - Automatically fetch/create View Models and bind them to Views based on tuning set in each View
 - Generates Blueprint events automatically for binding view model data to Blueprint logic, facilitating event-based updates to your Views
 - Custom editor extensions to improve view model workflows and debugging
