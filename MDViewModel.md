@@ -1,5 +1,3 @@
-# MDViewModel
-
 The MDViewModel plugin is an Unreal-ified implementation of the [Model-View-ViewModel pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) supporting UMG Widgets and Actor Blueprints as Views.
 
 - Bind UMG Widgets and Actor Blueprints to View Models
@@ -9,11 +7,11 @@ The MDViewModel plugin is an Unreal-ified implementation of the [Model-View-View
 - Custom editor extensions to improve view model workflows and debugging
 - FieldNotify properties and functions on view models are automatically exposed as Blueprint Events
 
-## Compatibility
+# Compatibility
 
 MDViewModel supports C++ projects using Unreal Engine 5.1 or greater. Features may vary depending on the engine version.
 
-## Philosophy
+# Philosophy
 
 This plugin is written with the assumption that you follow certain methodologies when using view models.
 
@@ -30,7 +28,7 @@ MDViewModel does what it can to streamline the most common workflows and pattern
 
 While this is how MDViewModel is intended to be used, it's powerful enough to be used (or abused) for other patterns as well.
 
-## Getting Started
+# Getting Started
 
 Check out the [Getting Started page](https://github.com/DoubleDeez/MDViewModel/wiki/Getting-Started) to get set up and learn how to create and bind to a view model.
 
