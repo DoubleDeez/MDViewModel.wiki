@@ -33,6 +33,6 @@ While this is how MDViewModel is intended to be used, it's powerful enough to be
 
 ## Getting Started
 
-_TODO - Link to wiki_
+Check out the [Getting Started page](https://github.com/DoubleDeez/MDViewModel/wiki/Getting-Started) to get set up and learn how to create and bind to a view model.
 
 https://github.com/DoubleDeez/MDViewModel/assets/1893819/59474726-c86b-42c8-8fce-4a7af77a8931
