@@ -1,6 +1,4 @@
-# Getting Started
-
-## Enabling the Plugin
+# Enabling the Plugin
 
 1. Clone this repo into your Plugins folder
 2. Launch the editor and enable the plugin
@@ -8,11 +6,11 @@
 3. In your project's `*.build.cs` file, you'll need to add `MDViewModel` as a dependency: `PublicDependencyModuleNames.Add("MDViewModel");`
 4. Next step is to set up a view model to use in your blueprints
 
-## Writing a View Model
+# Writing a View Model
 
 A view model is an intermediate object between a View (your UMG widget or Actor Blueprint) and the Model (the system/object you want data from).
 
-### C++
+## C++
 Start by creating a new class that extends from `UMDViewModelBase`.
 For this example, we're setting up a basic Character view model that we'll use to display the player's current character's name.
 
@@ -70,11 +68,11 @@ With our simple view model setup, we can compile and launch the editor where we'
 
 This is just a small portion of what you could do in your view model, for more advanced examples check out _[TODO - Link to advanced page on Writing View Models]_
 
-### Blueprint
+## Blueprint
 
 _BP View Model Classes Coming soon..._
 
-## Binding to the View Model in the Editor
+# Binding to the View Model in the Editor
 
 To display the character name from the Example Character View Model we setup above, create a simple UMG Widget with a TextBlock that we'll bind to our view model and add the widget to your HUD.
 
