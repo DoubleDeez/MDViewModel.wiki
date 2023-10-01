@@ -16,8 +16,7 @@ For this example, we're setting up a basic Character view model that we'll use t
 
 We'll add an `FText CharacterName;` property to our view model, making sure to mark it with `BlueprintReadOnly` so we can read it in our blueprints, `Transient` since we won't be serializing data in the property, and `FieldNotify` so that our blueprints can bind to it.
 
-We'll also override `void InitializeViewModel()` so that we can fetch the name from our character when the view model is created. We use `GetContextObjectEnsure()` to get the character. The view model's context object will be explained in the **Binding to the View Model in the Editor
-** section of this page.
+We'll also override `void InitializeViewModel()` so that we can fetch the name from our character when the view model is created. We use `GetContextObjectEnsure()` to get the character. The view model's context object will be explained in the **Binding to the View Model in the Editor** section of this page.
 
 _ExampleCharacterViewModel.h_
 ```cpp
