@@ -81,4 +81,6 @@ Click the **+ Add View Model** button at the bottom left of the view model edito
 
 ![image](https://github.com/DoubleDeez/MDViewModel/assets/1893819/e10c4c47-7741-4624-a7c6-512824d54858)
 
-This will open a new window where you'll select the view model you want to bind your View to and set how that view model instance will be retrieved or set on your View. 
+This will open a new window where you'll select the view model you want to bind your View to and set how that view model instance will be retrieved or set on your View.
+
+**WIP**
