@@ -69,7 +69,7 @@ This is just a small portion of what you could do in your view model, for more a
 
 ## Blueprint
 
-_BP View Model Classes Coming soon..._
+_BP View Model Class documention Coming soon..._
 
 # Binding to the View Model in the Editor
 
