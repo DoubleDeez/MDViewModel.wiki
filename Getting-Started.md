@@ -3,7 +3,8 @@
 1. Clone this repo into your Plugins folder
 2. Launch the editor and enable the plugin
 ![image](https://github.com/DoubleDeez/MDViewModel/assets/1893819/8996ddbd-f01d-42c1-8317-363bd2371006)
-3. In your project's `*.build.cs` file, you'll need to add `MDViewModel` as a dependency: `PublicDependencyModuleNames.Add("MDViewModel");`
+3. _This step is only necessary for creating View Models in C++_  
+In your project's `*.build.cs` file, you'll need to add `MDViewModel` as a dependency: `PublicDependencyModuleNames.Add("MDViewModel");`
 4. Next step is to set up a view model to use in your blueprints
 
 # Writing a View Model
